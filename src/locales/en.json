@@ -1,0 +1,43 @@
+{
+  "navbar": {
+    "title": "Lughmatch"
+  },
+  "lugh": {
+    "selectPlaceholder": "Select a Lugh"
+  },
+  "matchup": {
+    "title": "Weaknesses & Resistances",
+    "weak": "Weak against",
+    "veryWeak": "Very weak against",
+    "resistant": "Resistant",
+    "veryResistant": "Very resistant"
+  },
+  "skills": {
+    "title": "Skills"
+  },
+  "footer": {
+    "disclaimer": "This is a fan-made project. All content, images, and intellectual property belong to Lughsoft. The creator of this tool is not affiliated with or part of the Lugh World team."
+  },
+  "elements": {
+    "water": "Water",
+    "fire": "Fire",
+    "ice": "Ice",
+    "electric": "Electric",
+    "flying": "Flying",
+    "plant": "Plant",
+    "steel": "Steel",
+    "fighter": "Fighter",
+    "earth": "Earth",
+    "fairy": "Fairy",
+    "psychic": "Psychic",
+    "poison": "Poison",
+    "dragon": "Dragon",
+    "wood": "Wood",
+    "ghost": "Ghost",
+    "insect": "Insect",
+    "rock": "Rock",
+    "dark": "Dark",
+    "normal": "Normal",
+    "divine": "Divine"
+  }
+}

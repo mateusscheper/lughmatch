@@ -1,0 +1,43 @@
+{
+  "navbar": {
+    "title": "Lughmatch"
+  },
+  "lugh": {
+    "selectPlaceholder": "Selecione um Lugh"
+  },
+  "matchup": {
+    "title": "Fraquezas e Resistências",
+    "weak": "Fraco contra",
+    "veryWeak": "Muito fraco contra",
+    "resistant": "Resistente",
+    "veryResistant": "Muito resistente"
+  },
+  "skills": {
+    "title": "Magias"
+  },
+  "footer": {
+    "disclaimer": "Este é um projeto feito por fã. Todo o conteúdo, imagens e propriedade intelectual pertencem à Lughsoft. O criador desta ferramenta não é afiliado nem faz parte da equipe do Lugh World."
+  },
+  "elements": {
+    "water": "Água",
+    "fire": "Fogo",
+    "ice": "Gelo",
+    "electric": "Elétrico",
+    "flying": "Voador",
+    "plant": "Planta",
+    "steel": "Aço",
+    "fighter": "Lutador",
+    "earth": "Terra",
+    "fairy": "Fada",
+    "psychic": "Psíquico",
+    "poison": "Veneno",
+    "dragon": "Dragão",
+    "wood": "Madeira",
+    "ghost": "Fantasma",
+    "insect": "Inseto",
+    "rock": "Pedra",
+    "dark": "Noturno",
+    "normal": "Normal",
+    "divine": "Divino"
+  }
+}
