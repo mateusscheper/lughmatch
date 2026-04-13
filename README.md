@@ -7,6 +7,8 @@
 
 A fan-made matchup comparison tool for [Lugh World](https://www.lughworld.com) creatures.
 
+🔗 **Access the tool:** The tool can be accessed [here](https://mateusscheper.github.io/lughmatch).
+
 ## Features
 
 - **Lugh Comparison**: Select two Lughs side by side to compare their strengths and weaknesses
