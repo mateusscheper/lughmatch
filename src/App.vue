@@ -16,7 +16,7 @@ onMounted(() => loadLanguage());
   <div class="app-container">
     <nav class="navbar">
       <div class="navbar-left">
-        <span class="navbar-title">Lughmatch</span>
+        <span class="navbar-title">LughMatch</span>
       </div>
       <div class="navbar-right">
         <div class="navbar-links">
